@@ -1,3 +1,25 @@
+# Releases
+
+The Roboquest software is released as three components:
+* updater.py Python script
+* rq_core docker image
+* rq_ui docker image
+When a version of any of these components is released, a few things must be updated.
+
+## Releasing updater.py
+
+- Define a git Label in the u## or u### format, assign it to Issues and PRs
+- Update the VERSION constant in updater.py
+- Add the Label as a git tag to the commit ID being released
+- Update updater_version.txt on the registry
+
+## Releasing rq_core
+
+- Define a git Label in the v## format for a feature release or v##.# for a bug-fix release, assign it to Issues and PRs
+- Update the VERSION constant in rq_manage.py and the version label in Dockerfile.roboquest_core
+- Add the Label as a git tag to the commit ID being released
+- Update image_versions.json on the registry
+
 # Versioning
 
 The most important version definition for the Roboquest application is embedded in the docker image as the "version" label.
