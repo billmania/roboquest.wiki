@@ -1,4 +1,4 @@
-**Roboquest wikie**
+**Roboquest wiki**
 
 # Versioning
 
