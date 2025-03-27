@@ -7,9 +7,9 @@ There are also VERSION constants in a few of the source files.
 
 ## registry
 
-* /var/www/html/firmware_version.txt:image_versions.json
-* /var/www/html/firmware_version.txt:updater_version.txt:
-* /var/www/html/firmware_version.txt:firmware_version.txt:
+* /var/www/html/image_versions.json
+* /var/www/html/updater_version.txt:
+* /var/www/html/firmware_version.txt:
 
 ## rq_core
 
