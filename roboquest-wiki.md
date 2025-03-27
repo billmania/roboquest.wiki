@@ -1,5 +1,3 @@
-**Roboquest wiki**
-
 # Versioning
 
 The most important version definition for the Roboquest application is embedded in the docker image as the "version" label.
