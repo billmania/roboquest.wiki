@@ -48,4 +48,9 @@ There are also VERSION constants in a few of the source files.
 * public/js/rq_params.js:RQ_PARAMS.CONFIG_FORMAT_VERSION
 * public/js/rq_params.js:RQ_PARAMS.UPDATE_FORMAT_VERSION
 
+Retrieve the image version using
+```
+docker inspect -f {{.Config.Labels}} registry.q4excellence.com:5678/rq_ui
+```
+
 
