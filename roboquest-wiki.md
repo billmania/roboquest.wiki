@@ -66,7 +66,7 @@ docker inspect -f {{.Config.Labels}} registry.q4excellence.com:5678/rq_ui
 
     User guides for the browser User Interface components.
 
-* [rw_addons](https://github.com/billmania/roboquest_addons/wiki/rq_addons-wiki)
+* [rq_addons](https://github.com/billmania/roboquest_addons/wiki/rq_addons-wiki)
 
     How to add student-written components to the Roboquest software.
 
