@@ -6,6 +6,10 @@ The Roboquest software is released as three components:
 * rq_ui docker image
 When a version of any of these components is released, a few things must be updated.
 
+## OS microSD image
+
+- /opt/roboquest/version
+
 ## Releasing updater.py
 
 - Define a git Label in the u## or u### format, assign it to Issues and PRs
